@@ -9,6 +9,7 @@ Writes:
 """
 
 import os
+import re
 import sys
 import time
 from concurrent.futures import ProcessPoolExecutor
@@ -93,9 +94,25 @@ def main():
     return 1 if bad or any(h is None for _, h in mutants) else 0
 
 
+def filled_in(path):
+    """The run record line and the Actual and Pass/Fail cells that are already in the plan. They must survive a new run."""
+    record, cells = "**Run record:** who, date, CODESYS version", {}
+    if path.exists():
+        for line in path.read_text(encoding="utf-8").splitlines():
+            row = re.match(r"\| (T\d\d) \|.*\|([^|]*)\|([^|]*)\|$", line)
+            if row:
+                cells[row[1]] = "|".join(f" {c.strip()} " if c.strip() else " " for c in row.groups()[1:])
+            elif line.startswith("**Run record:**"):
+                record = line
+    return record, cells
+
+
 def write_plan():
+    plan = DOCS / "stage5_test_plan.md"
+    record, cells = filled_in(plan)
     L = ["# Stage 5: CODESYS test plan", "",
-         f"{len(CASES)} cases. **Actual** and **Pass/Fail** are for the manual run on the CODESYS screens. A blank cell means that the case has not been done by hand yet.", "",
+         f"{len(CASES)} cases. **Actual** and **Pass/Fail** are for the run on the CODESYS screens. A blank cell means that the case has not been done there yet.", "",
+         record, "",
          "A script has already run all cases in CODESYS: [codesys_results.md](codesys_results.md). Use it to compare, not to copy.", "",
          "Injection switches and recorder values are on the screen `VIS_FaultInject`. Settings such as `GVL_Param.tStarTime` "
          "are changed online: type the new value in *Prepared value*, then *Debug > Write values*.", "",
@@ -114,11 +131,11 @@ def write_plan():
             group = c["group"]
             L += [f"## {group}", "", "| ID | Steps | Expected | Actual | Pass/Fail |", "|---|---|---|---|---|"]
         steps = "<br>".join(f"{i}. {s}" for i, s in enumerate(c["steps"], 1))
-        L.append(f"| {c['id']} | **{c['title']}**<br>{steps} | {c['expected']} | | |")
+        L.append(f"| {c['id']} | **{c['title']}**<br>{steps} | {c['expected']} |{cells.get(c['id'], ' | ')}|")
         nxt = CASES.index(c) + 1
         if nxt == len(CASES) or CASES[nxt]["group"] != group:
             L.append("")
-    (DOCS / "stage5_test_plan.md").write_text("\n".join(L), encoding="utf-8", newline="\n")
+    plan.write_text("\n".join(L), encoding="utf-8", newline="\n")
 
 
 def write_precheck(results, scans, mutants):

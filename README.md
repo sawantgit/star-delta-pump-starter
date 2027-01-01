@@ -20,7 +20,8 @@ The rolling mill plant is hypothetical. No hardware was used.
 | Compiled in CODESYS V3.5 SP22 Patch 6 | 0 errors, 0 warnings |
 | Run in CODESYS simulation by a script, 2027-01-01 | 43 of 43 cases gave the expected result ([details](docs/codesys_results.md)) |
 | Both screens | Running in CODESYS. Start, stop, reset, E-stop, low suction (F10) and welded contactors (F08) tried with the mouse |
-| Manual run of the full test plan on the screens | **Not finished** ([test plan](docs/stage5_test_plan.md)). Blank *Actual* cells are not done yet |
+| Full test plan on the CODESYS screens, 2027-01-01 | Done by Claude (AI assistant) with mouse and keyboard: 43 of 43 cases as expected, after one step of T30 was changed ([test plan](docs/stage5_test_plan.md)) |
+| My own run of the tests | **Not done yet** |
 
 The Python check reads the real `.st` files and runs them on a simulated clock. It is early evidence, not a CODESYS result.
 The script run in CODESYS is real: the program ran in simulation mode while `run_in_codesys.py` pressed the buttons and read the values.
@@ -55,7 +56,7 @@ The demo runs the project's PLC code in Python. It is not a CODESYS run.
 | [docs/stage2_3_code_guide.md](docs/stage2_3_code_guide.md) | What each block does and why |
 | [docs/stage4_setup_guide.md](docs/stage4_setup_guide.md) | Opening the finished project, or building it by hand |
 | [docs/stage4_screens.md](docs/stage4_screens.md) | Every element of both screens |
-| [docs/stage5_test_plan.md](docs/stage5_test_plan.md) | 43 test cases with steps and expected results |
+| [docs/stage5_test_plan.md](docs/stage5_test_plan.md) | 43 test cases with steps, expected and actual results |
 | [docs/codesys_results.md](docs/codesys_results.md) | Results of the script run in CODESYS |
 | [docs/stage6_maintenance_pack.md](docs/stage6_maintenance_pack.md) | SOP, lockout/tagout, preventive maintenance, 5-Why, limitations |
 | `codesys/StarDeltaPump.project` | **The finished CODESYS project** |
@@ -117,12 +118,13 @@ python python\run_in_codesys.py
 - [x] KM2 and KM3 outputs are never on together in any CODESYS test (script run)
 - [x] Every fault has been injected and gives the right code (script run)
 - [x] Measured values are within 10% of the references (script run)
-- [ ] The test plan has been repeated by hand on the screens
+- [x] The test plan has been run on the CODESYS screens (by Claude, with mouse and keyboard)
+- [ ] I have repeated the main tests myself
 
 ## How it was made
 
-I set the specification and the limits of the project. An AI assistant (Claude) wrote most of the code and documents from it and ran
-the scripted tests. The manual test run on the screens is mine and is not finished yet.
+I set the specification and the limits of the project. An AI assistant (Claude) wrote most of the code and documents from it, ran
+the scripted tests, and ran the test plan on the CODESYS screens. My own run of the tests is still to do.
 
 ## Limitations
 

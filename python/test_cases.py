@@ -223,7 +223,8 @@ def _(r):
 
 
 @case("Normal operation", "Stop beats start",
-      ["In READY, hold STOP and press START.", "Release STOP while START is still held.", "Release both."],
+      ["In READY, hold STOP and press START. With one mouse, write GVL_HMI.xStopPressed and xStartPB instead.",
+       "Release STOP while START is still held.", "Release both."],
       "The motor never starts. Message: stop button pressed or its circuit is open.")
 def _(r):
     r.to("READY")
@@ -616,7 +617,8 @@ def _(r):
 
 
 @case("Interlocks and restart", "Both contactor requests forced on",
-      ["In READY turn on Test request KM2 and Test request KM3 together.", "Turn both off.",
+      ["In READY write GVL_Sim.xTestReqKM2 and xTestReqKM3 := TRUE in one go: prepare both, then Write values. "
+       "One mouse cannot press both buttons at once, and the first request alone trips F08.", "Turn both off in one go.",
        "Press START. During STAR turn on Test request KM2.", "RESET. Start again and during DELTA turn on Test request KM3."],
       "KM2 and KM3 outputs are never on together. In READY neither closes. In STAR and DELTA the running contactor "
       "drops out and F07 trips. The overlap counter stays 0.")
@@ -642,7 +644,8 @@ def _(r):
 
 
 @case("Interlocks and restart", "START held during reset",
-      ["Cause F10, then clear it. Hold START, press RESET, keep holding START for 10 s.", "Release START and press it again."],
+      ["Cause F10, then clear it. Hold START (with one mouse, write GVL_HMI.xStartPB := TRUE), press RESET, "
+       "keep holding START for 10 s.", "Release START and press it again."],
       "No start while START is held. The new press starts the motor.")
 def _(r):
     r.running()
@@ -685,7 +688,8 @@ def _(r):
 
 
 @case("Interlocks and restart", "PLC power cycle while running and in FAULT",
-      ["While running, use Online > Reset warm, then Start.", "Cause F10. Use Reset warm and Start again.", "RESET."],
+      ["While running, use Online > Reset warm, then Start. CODESYS closes the VIS_FaultInject tab: open it again.",
+       "Cause F10. Use Reset warm and Start again.", "RESET."],
       "After the first cycle the motor stays stopped and thermal % is kept. After the second, F10 is still latched.")
 def _(r):
     r.running()
@@ -788,7 +792,8 @@ def _(r):
 
 
 @case("KPIs, warnings and screen", "Event buffer and lamp test",
-      ["Start and stop the pump a few times. Look at the newest events.", "Press Lamp test."],
+      ["Start and stop the pump a few times. Look at the newest events. The index is PRG_Main.fbLog.iNext.",
+       "Press Lamp test."],
       "Newest event on top. The buffer index wraps after 100 entries. Both lamps light only while Lamp test is held.")
 def _(r):
     log = r.plc.PRG_Main.fbLog
