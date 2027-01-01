@@ -118,6 +118,11 @@ python python\run_in_codesys.py
 - [x] Measured values are within 10% of the references (script run)
 - [ ] The test plan has been repeated by hand on the screens
 
+## How it was made
+
+I set the specification and the limits of the project. An AI assistant (Claude) wrote most of the code and documents from it and ran
+the scripted tests. The manual test run on the screens is mine and is not finished yet.
+
 ## Limitations
 
 Simulation only. The model ignores changeover transients from residual voltage, so real peaks can be higher. Motor curves are typical, not
