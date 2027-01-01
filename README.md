@@ -28,7 +28,8 @@ The script run in CODESYS is real: the program ran in simulation mode while `run
 ## Open it in CODESYS
 
 Keep the project in a folder with a short path, otherwise the screen buttons ignore the mouse.
-Open `codesys/StarDeltaPump.project`, then *Online > Login*, *Debug > Start*, and double-click **VIS_Main**.
+Double-click `open_pump.cmd`: it opens the project, logs in to the simulation and starts it.
+Or open `codesys/StarDeltaPump.project` by hand, then *Online > Login*, *Debug > Start*, and double-click **VIS_Main**.
 The [setup guide](docs/stage4_setup_guide.md) has every click.
 
 For a guided demo of about 100 seconds, run [play_demo.py](codesys/play_demo.py) there with *Tools > Scripting > Execute Script File*.

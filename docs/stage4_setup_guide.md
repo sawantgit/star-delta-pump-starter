@@ -5,6 +5,11 @@ Start with section 1. Sections 2 to 4 are for building it again by hand, which i
 
 ## 1. Open and run the finished project
 
+**Quick way (Windows):** close CODESYS, then double-click `open_pump.cmd` in the project folder. It opens the project, logs in to the
+simulation and starts the program. Wait about 40 seconds until READY shows. If no screen is open, double-click **VIS_Main**.
+
+By hand:
+
 0. Keep the project in a folder with a **short path**, for example `Documents\StarDeltaPump`. The reason is below.
 1. Open CODESYS. *File > Open Project* > `codesys/StarDeltaPump.project`.
 2. Check that *Online > Simulation* is ticked.
@@ -18,6 +23,10 @@ To stop: *Online > Logout*. Simulation mode needs no hardware.
 
 **Guided demo (about 100 seconds):** open VIS_Main, then *Tools > Scripting > Execute Script File* >
 [play_demo.py](../codesys/play_demo.py). It presses the buttons for you: a normal start, a low suction trip, a welded KM3 and an E-stop.
+
+**If the screen shows `%s`, `%.1f A` and black frames:** CODESYS is logged out and shows the drawing view. Do not drag anything there.
+Do steps 3 and 4 again, or close CODESYS and use `open_pump.cmd`. If CODESYS asks about symbol libraries (*Project Environment*), choose **Cancel**. The project does not need them.
+If the device tree is missing, click the **Devices** tab at the bottom left. If panels are missing, use *Window > Reset Window Layout*.
 
 **If the buttons on the screen do not react to the mouse:** the folder path is too long. CODESYS adds files next to the project
 whose names are about 85 characters longer than the project's own. With a total of 294 characters the screen still showed live values but
