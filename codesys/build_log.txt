@@ -1,0 +1,9 @@
+device CODESYS Control Win V3 x64 3.5.22.60
+objects in ST: 32
+ladder PRG_Permissives imported
+ladder PRG_Outputs imported
+task MainTask t#10ms calls PRG_Main
+screen VIS_FaultInject 86 elements
+screen VIS_Main 100 elements
+libraries #IoStandard, #3SLicense, #CAA Device Diagnosis, #BreakpointLogging, #Standard, #System_VisuElems, #System_VisuElemMeter, #System_VisuElemsSpecialControls, #System_VisuElemsWinControls, #System_VisuElemTextEditor, #System_VisuElemTrace, #System_VisuNativeControl, #System_VisuElemsAlarm, #System_VisuElemCamDisplayer, #System_VisuElem3DPath, #System_VisuElemsDateTime, #System_VisuElemXYChart, #System_VisuInputs
+compiled: 0 errors, 0 warnings

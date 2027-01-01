@@ -1,0 +1,11 @@
+# Files that CODESYS writes next to the project
+*.~u
+*.opt
+*.precompilecache
+*.bootinfo
+*.bootinfo_guids
+*.compileinfo
+
+# Python
+__pycache__/
+*.pyc

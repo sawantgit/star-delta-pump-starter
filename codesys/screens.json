@@ -1,0 +1,3397 @@
+{
+ "VIS_Main": [
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 0,
+    "Position.Y": 0,
+    "Position.Width": 1280,
+    "Position.Height": 800,
+    "Color variables.Normal state.Fill color": "16#FFD4D4D4",
+    "Color variables.Normal state.Frame color": "16#FFD4D4D4"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 0,
+    "Position.Y": 0,
+    "Position.Width": 1280,
+    "Position.Height": 44,
+    "Texts.Text": "COOLING WATER PUMP 37 kW   STAR-DELTA STARTER   (SIMULATION)",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "18",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 20,
+    "Position.Y": 52,
+    "Position.Width": 240,
+    "Position.Height": 40,
+    "Texts.Text": "%s",
+    "Text variables.Text variable": "GVL_HMI.sState",
+    "Font variables.Size": "20",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Color variables.Normal state.Fill color": "16#FFFFFFFF",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 270,
+    "Position.Y": 52,
+    "Position.Width": 990,
+    "Position.Height": 40,
+    "Texts.Text": "  %s",
+    "Text variables.Text variable": "GVL_HMI.sMessage",
+    "Font variables.Size": "18",
+    "Font variables.Color": "16#FF303030",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFFFFFFF",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 20,
+    "Position.Y": 102,
+    "Position.Width": 400,
+    "Position.Height": 368,
+    "Texts.Text": "",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 30,
+    "Position.Y": 106,
+    "Position.Width": 380,
+    "Position.Height": 22,
+    "Texts.Text": "415 V, 50 Hz",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Line",
+   "set": {
+    "Position.Points.[0].X": 60,
+    "Position.Points.[0].Y": 132,
+    "Position.Points.[1].X": 380,
+    "Position.Points.[1].Y": 132,
+    "Appearance.Line width": 3,
+    "Color variables.Color": "16#FF606060"
+   }
+  },
+  {
+   "type": "Line",
+   "set": {
+    "Position.Points.[0].X": 220,
+    "Position.Points.[0].Y": 132,
+    "Position.Points.[1].X": 220,
+    "Position.Points.[1].Y": 150,
+    "Appearance.Line width": 3,
+    "Color variables.Color": "16#FF606060"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 150,
+    "Position.Y": 150,
+    "Position.Width": 140,
+    "Position.Height": 34,
+    "Texts.Text": "Q1 %s",
+    "Text variables.Text variable": "GVL_HMI.sQ1",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Toggle color": "NOT GVL_Sim.xBreakerClosed",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFF07369"
+   }
+  },
+  {
+   "type": "Line",
+   "set": {
+    "Position.Points.[0].X": 220,
+    "Position.Points.[0].Y": 184,
+    "Position.Points.[1].X": 220,
+    "Position.Points.[1].Y": 204,
+    "Appearance.Line width": 3,
+    "Color variables.Color": "16#FF606060"
+   }
+  },
+  {
+   "type": "Line",
+   "set": {
+    "Position.Points.[0].X": 110,
+    "Position.Points.[0].Y": 204,
+    "Position.Points.[1].X": 330,
+    "Position.Points.[1].Y": 204,
+    "Appearance.Line width": 3,
+    "Color variables.Color": "16#FF606060"
+   }
+  },
+  {
+   "type": "Line",
+   "set": {
+    "Position.Points.[0].X": 110,
+    "Position.Points.[0].Y": 204,
+    "Position.Points.[1].X": 110,
+    "Position.Points.[1].Y": 224,
+    "Appearance.Line width": 3,
+    "Color variables.Color": "16#FF606060"
+   }
+  },
+  {
+   "type": "Line",
+   "set": {
+    "Position.Points.[0].X": 330,
+    "Position.Points.[0].Y": 204,
+    "Position.Points.[1].X": 330,
+    "Position.Points.[1].Y": 224,
+    "Appearance.Line width": 3,
+    "Color variables.Color": "16#FF606060"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 40,
+    "Position.Y": 224,
+    "Position.Width": 140,
+    "Position.Height": 40,
+    "Texts.Text": "KM1 %s",
+    "Text variables.Text variable": "GVL_HMI.sKM1",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Toggle color": "GVL_HMI.xKM1_Alarm",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFF07369"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 260,
+    "Position.Y": 224,
+    "Position.Width": 140,
+    "Position.Height": 40,
+    "Texts.Text": "KM2 %s",
+    "Text variables.Text variable": "GVL_HMI.sKM2",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Toggle color": "GVL_HMI.xKM2_Alarm",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFF07369"
+   }
+  },
+  {
+   "type": "Line",
+   "set": {
+    "Position.Points.[0].X": 110,
+    "Position.Points.[0].Y": 264,
+    "Position.Points.[1].X": 110,
+    "Position.Points.[1].Y": 280,
+    "Appearance.Line width": 3,
+    "Color variables.Color": "16#FF606060"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 40,
+    "Position.Y": 280,
+    "Position.Width": 140,
+    "Position.Height": 34,
+    "Texts.Text": "F1 %.0f %%",
+    "Text variables.Text variable": "GVL_Status.rThermal_pct",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Toggle color": "GVL_Status.rThermal_pct >= 100.0",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFF07369"
+   }
+  },
+  {
+   "type": "Line",
+   "set": {
+    "Position.Points.[0].X": 110,
+    "Position.Points.[0].Y": 314,
+    "Position.Points.[1].X": 110,
+    "Position.Points.[1].Y": 350,
+    "Appearance.Line width": 3,
+    "Color variables.Color": "16#FF606060"
+   }
+  },
+  {
+   "type": "Line",
+   "set": {
+    "Position.Points.[0].X": 330,
+    "Position.Points.[0].Y": 264,
+    "Position.Points.[1].X": 330,
+    "Position.Points.[1].Y": 410,
+    "Appearance.Line width": 3,
+    "Color variables.Color": "16#FF606060"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 40,
+    "Position.Y": 350,
+    "Position.Width": 220,
+    "Position.Height": 48,
+    "Texts.Text": "MOTOR %.0f rpm",
+    "Text variables.Text variable": "GVL_IO.AI_Speed_rpm",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "Line",
+   "set": {
+    "Position.Points.[0].X": 260,
+    "Position.Points.[0].Y": 374,
+    "Position.Points.[1].X": 330,
+    "Position.Points.[1].Y": 374,
+    "Appearance.Line width": 3,
+    "Color variables.Color": "16#FF606060"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 260,
+    "Position.Y": 410,
+    "Position.Width": 140,
+    "Position.Height": 40,
+    "Texts.Text": "KM3 %s",
+    "Text variables.Text variable": "GVL_HMI.sKM3",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Toggle color": "GVL_HMI.xKM3_Alarm",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFF07369"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 40,
+    "Position.Y": 410,
+    "Position.Width": 180,
+    "Position.Height": 40,
+    "Texts.Text": "Valve %s",
+    "Text variables.Text variable": "GVL_HMI.sValve",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 440,
+    "Position.Y": 102,
+    "Position.Width": 320,
+    "Position.Height": 236,
+    "Texts.Text": "",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 450,
+    "Position.Y": 112,
+    "Position.Width": 170,
+    "Position.Height": 28,
+    "Texts.Text": "Line current",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 620,
+    "Position.Y": 112,
+    "Position.Width": 130,
+    "Position.Height": 28,
+    "Texts.Text": "%.1f A",
+    "Text variables.Text variable": "GVL_Status.rLineCurrent_A",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 450,
+    "Position.Y": 149,
+    "Position.Width": 170,
+    "Position.Height": 28,
+    "Texts.Text": "Speed",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 620,
+    "Position.Y": 149,
+    "Position.Width": 130,
+    "Position.Height": 28,
+    "Texts.Text": "%.0f rpm",
+    "Text variables.Text variable": "GVL_IO.AI_Speed_rpm",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 450,
+    "Position.Y": 186,
+    "Position.Width": 170,
+    "Position.Height": 28,
+    "Texts.Text": "Thermal (100 % trips)",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 620,
+    "Position.Y": 186,
+    "Position.Width": 130,
+    "Position.Height": 28,
+    "Texts.Text": "%.0f %%",
+    "Text variables.Text variable": "GVL_Status.rThermal_pct",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Color variables.Toggle color": "GVL_Status.rThermal_pct > 90.0",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFF0AA28"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 450,
+    "Position.Y": 223,
+    "Position.Width": 170,
+    "Position.Height": 28,
+    "Texts.Text": "Supply voltage",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 620,
+    "Position.Y": 223,
+    "Position.Width": 130,
+    "Position.Height": 28,
+    "Texts.Text": "%.0f %%",
+    "Text variables.Text variable": "GVL_IO.AI_SupplyVolt_pct",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Color variables.Toggle color": "GVL_IO.AI_SupplyVolt_pct < 80.0",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFF07369"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 450,
+    "Position.Y": 260,
+    "Position.Width": 170,
+    "Position.Height": 28,
+    "Texts.Text": "Suction pressure",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 620,
+    "Position.Y": 260,
+    "Position.Width": 130,
+    "Position.Height": 28,
+    "Texts.Text": "%.2f bar",
+    "Text variables.Text variable": "GVL_IO.AI_SuctionPress_bar",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Color variables.Toggle color": "GVL_IO.AI_SuctionPress_bar < 0.5",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFF07369"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 450,
+    "Position.Y": 297,
+    "Position.Width": 170,
+    "Position.Height": 28,
+    "Texts.Text": "Bearing",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 620,
+    "Position.Y": 297,
+    "Position.Width": 130,
+    "Position.Height": 28,
+    "Texts.Text": "%.0f °C",
+    "Text variables.Text variable": "GVL_IO.AI_BearingTemp_C",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Color variables.Toggle color": "GVL_Status.xW01_BearingWarm",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFF0AA28"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 780,
+    "Position.Y": 102,
+    "Position.Width": 480,
+    "Position.Height": 236,
+    "Texts.Text": "",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 790,
+    "Position.Y": 106,
+    "Position.Width": 460,
+    "Position.Height": 20,
+    "Texts.Text": "MISSING PERMISSIVES (empty when all are OK)",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 790,
+    "Position.Y": 128,
+    "Position.Width": 460,
+    "Position.Height": 18,
+    "Texts.Text": "%s",
+    "Text variables.Text variable": "GVL_HMI.asMissing[1]",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FFA01414",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 790,
+    "Position.Y": 147,
+    "Position.Width": 460,
+    "Position.Height": 18,
+    "Texts.Text": "%s",
+    "Text variables.Text variable": "GVL_HMI.asMissing[2]",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FFA01414",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 790,
+    "Position.Y": 166,
+    "Position.Width": 460,
+    "Position.Height": 18,
+    "Texts.Text": "%s",
+    "Text variables.Text variable": "GVL_HMI.asMissing[3]",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FFA01414",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 790,
+    "Position.Y": 185,
+    "Position.Width": 460,
+    "Position.Height": 18,
+    "Texts.Text": "%s",
+    "Text variables.Text variable": "GVL_HMI.asMissing[4]",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FFA01414",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 790,
+    "Position.Y": 204,
+    "Position.Width": 460,
+    "Position.Height": 18,
+    "Texts.Text": "%s",
+    "Text variables.Text variable": "GVL_HMI.asMissing[5]",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FFA01414",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 790,
+    "Position.Y": 223,
+    "Position.Width": 460,
+    "Position.Height": 18,
+    "Texts.Text": "%s",
+    "Text variables.Text variable": "GVL_HMI.asMissing[6]",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FFA01414",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 790,
+    "Position.Y": 242,
+    "Position.Width": 460,
+    "Position.Height": 18,
+    "Texts.Text": "%s",
+    "Text variables.Text variable": "GVL_HMI.asMissing[7]",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FFA01414",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 790,
+    "Position.Y": 261,
+    "Position.Width": 460,
+    "Position.Height": 18,
+    "Texts.Text": "%s",
+    "Text variables.Text variable": "GVL_HMI.asMissing[8]",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FFA01414",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 790,
+    "Position.Y": 280,
+    "Position.Width": 460,
+    "Position.Height": 18,
+    "Texts.Text": "%s",
+    "Text variables.Text variable": "GVL_HMI.asMissing[9]",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FFA01414",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 790,
+    "Position.Y": 299,
+    "Position.Width": 460,
+    "Position.Height": 18,
+    "Texts.Text": "%s",
+    "Text variables.Text variable": "GVL_HMI.asMissing[10]",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FFA01414",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 790,
+    "Position.Y": 318,
+    "Position.Width": 460,
+    "Position.Height": 18,
+    "Texts.Text": "%s",
+    "Text variables.Text variable": "GVL_HMI.asMissing[11]",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FFA01414",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 440,
+    "Position.Y": 348,
+    "Position.Width": 820,
+    "Position.Height": 122,
+    "Texts.Text": "",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Toggle color": "GVL_Status.xFaultActive",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFF07369"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 450,
+    "Position.Y": 352,
+    "Position.Width": 800,
+    "Position.Height": 22,
+    "Texts.Text": "%s",
+    "Text variables.Text variable": "GVL_HMI.sFault",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 450,
+    "Position.Y": 375,
+    "Position.Width": 800,
+    "Position.Height": 22,
+    "Texts.Text": "Cause: %s",
+    "Text variables.Text variable": "GVL_HMI.sFaultCause",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 450,
+    "Position.Y": 398,
+    "Position.Width": 800,
+    "Position.Height": 22,
+    "Texts.Text": "First check: %s",
+    "Text variables.Text variable": "GVL_HMI.sFaultCheck",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 450,
+    "Position.Y": 421,
+    "Position.Width": 800,
+    "Position.Height": 22,
+    "Texts.Text": "Recorded: %s",
+    "Text variables.Text variable": "GVL_HMI.sFaultDetail",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 450,
+    "Position.Y": 445,
+    "Position.Width": 800,
+    "Position.Height": 22,
+    "Texts.Text": "Warning: %s",
+    "Text variables.Text variable": "GVL_HMI.sWarning",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Toggle color": "GVL_HMI.sWarning <> ''",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFF0AA28",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "SEL(GVL_HMI.sWarning <> '', 1, 0)"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 20,
+    "Position.Y": 480,
+    "Position.Width": 400,
+    "Position.Height": 210,
+    "Texts.Text": "",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "RoundedRectangle",
+   "set": {
+    "Position.X": 35,
+    "Position.Y": 492,
+    "Position.Width": 115,
+    "Position.Height": 56,
+    "Texts.Text": "START",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "18",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Color variables.Normal state.Fill color": "16#FFF4F4F4",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Input configuration.Tap.Variable": "GVL_HMI.xStartPB"
+   },
+   "page": null
+  },
+  {
+   "type": "RoundedRectangle",
+   "set": {
+    "Position.X": 160,
+    "Position.Y": 492,
+    "Position.Width": 115,
+    "Position.Height": 56,
+    "Texts.Text": "STOP",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "18",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Color variables.Normal state.Fill color": "16#FFF4F4F4",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Input configuration.Tap.Variable": "GVL_HMI.xStopPressed"
+   },
+   "page": null
+  },
+  {
+   "type": "RoundedRectangle",
+   "set": {
+    "Position.X": 285,
+    "Position.Y": 492,
+    "Position.Width": 120,
+    "Position.Height": 56,
+    "Texts.Text": "RESET",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "18",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Color variables.Normal state.Fill color": "16#FFF4F4F4",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Input configuration.Tap.Variable": "GVL_HMI.xResetPB"
+   },
+   "page": null
+  },
+  {
+   "type": "RoundedRectangle",
+   "set": {
+    "Position.X": 35,
+    "Position.Y": 560,
+    "Position.Width": 240,
+    "Position.Height": 56,
+    "Texts.Text": "E-STOP (toggle)",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "18",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Color variables.Toggle color": "GVL_HMI.xEStopPressed",
+    "Color variables.Normal state.Fill color": "16#FFF4F4F4",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFF07369",
+    "Input configuration.Toggle.Variable": "GVL_HMI.xEStopPressed"
+   },
+   "page": null
+  },
+  {
+   "type": "RoundedRectangle",
+   "set": {
+    "Position.X": 285,
+    "Position.Y": 560,
+    "Position.Width": 120,
+    "Position.Height": 56,
+    "Texts.Text": "LAMP TEST",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFF4F4F4",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Input configuration.Tap.Variable": "GVL_HMI.xLampTest"
+   },
+   "page": null
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 35,
+    "Position.Y": 630,
+    "Position.Width": 115,
+    "Position.Height": 44,
+    "Texts.Text": "RUN",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Toggle color": "GVL_IO.DQ_RunLamp",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFA0A0A0"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 160,
+    "Position.Y": 630,
+    "Position.Width": 115,
+    "Position.Height": 44,
+    "Texts.Text": "FAULT",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Toggle color": "GVL_IO.DQ_FaultLamp",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFF07369"
+   }
+  },
+  {
+   "type": "RoundedRectangle",
+   "set": {
+    "Position.X": 285,
+    "Position.Y": 630,
+    "Position.Width": 120,
+    "Position.Height": 44,
+    "Texts.Text": "FAULT INJECTION",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "12",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFF4F4F4",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   },
+   "page": "VIS_FaultInject"
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 440,
+    "Position.Y": 480,
+    "Position.Width": 820,
+    "Position.Height": 210,
+    "Texts.Text": "",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFFFFFFF",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "Line",
+   "set": {
+    "Position.Points.[0].X": 490,
+    "Position.Points.[0].Y": 665,
+    "Position.Points.[1].X": 1210,
+    "Position.Points.[1].Y": 665,
+    "Appearance.Line width": 1,
+    "Color variables.Color": "16#FFC8C8C8"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 444,
+    "Position.Y": 657,
+    "Position.Width": 44,
+    "Position.Height": 16,
+    "Texts.Text": "0 A",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "11",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 1212,
+    "Position.Y": 657,
+    "Position.Width": 46,
+    "Position.Height": 16,
+    "Texts.Text": "0",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "11",
+    "Font variables.Color": "16#FF707070",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Line",
+   "set": {
+    "Position.Points.[0].X": 490,
+    "Position.Points.[0].Y": 610,
+    "Position.Points.[1].X": 1210,
+    "Position.Points.[1].Y": 610,
+    "Appearance.Line width": 1,
+    "Color variables.Color": "16#FFC8C8C8"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 444,
+    "Position.Y": 602,
+    "Position.Width": 44,
+    "Position.Height": 16,
+    "Texts.Text": "150 A",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "11",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 1212,
+    "Position.Y": 602,
+    "Position.Width": 46,
+    "Position.Height": 16,
+    "Texts.Text": "533",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "11",
+    "Font variables.Color": "16#FF707070",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Line",
+   "set": {
+    "Position.Points.[0].X": 490,
+    "Position.Points.[0].Y": 555,
+    "Position.Points.[1].X": 1210,
+    "Position.Points.[1].Y": 555,
+    "Appearance.Line width": 1,
+    "Color variables.Color": "16#FFC8C8C8"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 444,
+    "Position.Y": 547,
+    "Position.Width": 44,
+    "Position.Height": 16,
+    "Texts.Text": "300 A",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "11",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 1212,
+    "Position.Y": 547,
+    "Position.Width": 46,
+    "Position.Height": 16,
+    "Texts.Text": "1067",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "11",
+    "Font variables.Color": "16#FF707070",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Line",
+   "set": {
+    "Position.Points.[0].X": 490,
+    "Position.Points.[0].Y": 500,
+    "Position.Points.[1].X": 1210,
+    "Position.Points.[1].Y": 500,
+    "Appearance.Line width": 1,
+    "Color variables.Color": "16#FFC8C8C8"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 444,
+    "Position.Y": 492,
+    "Position.Width": 44,
+    "Position.Height": 16,
+    "Texts.Text": "450 A",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "11",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 1212,
+    "Position.Y": 492,
+    "Position.Width": 46,
+    "Position.Height": 16,
+    "Texts.Text": "1600",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "11",
+    "Font variables.Color": "16#FF707070",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 1186,
+    "Position.Y": 671,
+    "Position.Width": 48,
+    "Position.Height": 16,
+    "Texts.Text": "now",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "11",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 1006,
+    "Position.Y": 671,
+    "Position.Width": 48,
+    "Position.Height": 16,
+    "Texts.Text": "-15 s",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "11",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 826,
+    "Position.Y": 671,
+    "Position.Width": 48,
+    "Position.Height": 16,
+    "Texts.Text": "-30 s",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "11",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 646,
+    "Position.Y": 671,
+    "Position.Width": 48,
+    "Position.Height": 16,
+    "Texts.Text": "-45 s",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "11",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 466,
+    "Position.Y": 671,
+    "Position.Width": 48,
+    "Position.Height": 16,
+    "Texts.Text": "-60 s",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "11",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 494,
+    "Position.Y": 482,
+    "Position.Width": 300,
+    "Position.Height": 16,
+    "Texts.Text": "Line current, A (dark, left axis)",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "11",
+    "Font variables.Color": "16#FF303030",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 906,
+    "Position.Y": 482,
+    "Position.Width": 300,
+    "Position.Height": 16,
+    "Texts.Text": "Speed, rpm (grey, right axis)",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "11",
+    "Font variables.Color": "16#FF707070",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Polyline",
+   "set": {
+    "Dynamic points.Array of points": "ADR(PRG_Trend.astSpeed)",
+    "Dynamic points.Number of points": "241",
+    "Appearance.Line width": 2,
+    "Color variables.Normal state.Frame color": "16#FF909090"
+   }
+  },
+  {
+   "type": "Polyline",
+   "set": {
+    "Dynamic points.Array of points": "ADR(PRG_Trend.astCurrent)",
+    "Dynamic points.Number of points": "241",
+    "Appearance.Line width": 2,
+    "Color variables.Normal state.Frame color": "16#FF202020"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 20,
+    "Position.Y": 700,
+    "Position.Width": 1240,
+    "Position.Height": 90,
+    "Texts.Text": "",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 30,
+    "Position.Y": 706,
+    "Position.Width": 165,
+    "Position.Height": 24,
+    "Texts.Text": "Operating h",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 30,
+    "Position.Y": 734,
+    "Position.Width": 165,
+    "Position.Height": 40,
+    "Texts.Text": "%.3f",
+    "Text variables.Text variable": "GVL_HMI.rHours",
+    "Font variables.Size": "18",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 205,
+    "Position.Y": 706,
+    "Position.Width": 165,
+    "Position.Height": 24,
+    "Texts.Text": "Starts",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 205,
+    "Position.Y": 734,
+    "Position.Width": 165,
+    "Position.Height": 40,
+    "Texts.Text": "%u",
+    "Text variables.Text variable": "GVL_Retain.stKPI.udiStarts",
+    "Font variables.Size": "18",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 380,
+    "Position.Y": 706,
+    "Position.Width": 165,
+    "Position.Height": 24,
+    "Texts.Text": "Failures",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 380,
+    "Position.Y": 734,
+    "Position.Width": 165,
+    "Position.Height": 40,
+    "Texts.Text": "%u",
+    "Text variables.Text variable": "GVL_Retain.stKPI.udiFailures",
+    "Font variables.Size": "18",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 555,
+    "Position.Y": 706,
+    "Position.Width": 165,
+    "Position.Height": 24,
+    "Texts.Text": "MTBF h",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 555,
+    "Position.Y": 734,
+    "Position.Width": 165,
+    "Position.Height": 40,
+    "Texts.Text": "%.3f",
+    "Text variables.Text variable": "GVL_HMI.rMTBF_h",
+    "Font variables.Size": "18",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 730,
+    "Position.Y": 706,
+    "Position.Width": 165,
+    "Position.Height": 24,
+    "Texts.Text": "MTTR h",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 730,
+    "Position.Y": 734,
+    "Position.Width": 165,
+    "Position.Height": 40,
+    "Texts.Text": "%.3f",
+    "Text variables.Text variable": "GVL_HMI.rMTTR_h",
+    "Font variables.Size": "18",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 905,
+    "Position.Y": 706,
+    "Position.Width": 165,
+    "Position.Height": 24,
+    "Texts.Text": "Availability",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 905,
+    "Position.Y": 734,
+    "Position.Width": 165,
+    "Position.Height": 40,
+    "Texts.Text": "%.1f %%",
+    "Text variables.Text variable": "GVL_HMI.rAvailability_pct",
+    "Font variables.Size": "18",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "RoundedRectangle",
+   "set": {
+    "Position.X": 1090,
+    "Position.Y": 734,
+    "Position.Width": 160,
+    "Position.Height": 40,
+    "Texts.Text": "CLEAR KPI",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFF4F4F4",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Input configuration.Tap.Variable": "GVL_HMI.xClearKPI"
+   },
+   "page": null
+  }
+ ],
+ "VIS_FaultInject": [
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 0,
+    "Position.Y": 0,
+    "Position.Width": 1280,
+    "Position.Height": 800,
+    "Color variables.Normal state.Fill color": "16#FFD4D4D4",
+    "Color variables.Normal state.Frame color": "16#FFD4D4D4"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 0,
+    "Position.Y": 0,
+    "Position.Width": 1280,
+    "Position.Height": 44,
+    "Texts.Text": "FAULT INJECTION   (SIMULATION ONLY)",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "18",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 20,
+    "Position.Y": 52,
+    "Position.Width": 240,
+    "Position.Height": 40,
+    "Texts.Text": "%s",
+    "Text variables.Text variable": "GVL_HMI.sState",
+    "Font variables.Size": "20",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Color variables.Normal state.Fill color": "16#FFFFFFFF",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 270,
+    "Position.Y": 52,
+    "Position.Width": 800,
+    "Position.Height": 40,
+    "Texts.Text": "  %s",
+    "Text variables.Text variable": "GVL_HMI.sFault",
+    "Font variables.Size": "18",
+    "Font variables.Color": "16#FF303030",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Toggle color": "GVL_Status.xFaultActive",
+    "Color variables.Normal state.Fill color": "16#FFFFFFFF",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFF07369"
+   }
+  },
+  {
+   "type": "RoundedRectangle",
+   "set": {
+    "Position.X": 1080,
+    "Position.Y": 52,
+    "Position.Width": 180,
+    "Position.Height": 40,
+    "Texts.Text": "BACK TO MAIN",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFF4F4F4",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   },
+   "page": "VIS_Main"
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 20,
+    "Position.Y": 102,
+    "Position.Width": 620,
+    "Position.Height": 330,
+    "Texts.Text": "",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "RoundedRectangle",
+   "set": {
+    "Position.X": 32,
+    "Position.Y": 112,
+    "Position.Width": 192,
+    "Position.Height": 52,
+    "Texts.Text": "KM1 welded",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Toggle color": "GVL_Sim.stInj.xKM1_Welded",
+    "Color variables.Normal state.Fill color": "16#FFF4F4F4",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFF0AA28",
+    "Input configuration.Toggle.Variable": "GVL_Sim.stInj.xKM1_Welded"
+   },
+   "page": null
+  },
+  {
+   "type": "RoundedRectangle",
+   "set": {
+    "Position.X": 234,
+    "Position.Y": 112,
+    "Position.Width": 192,
+    "Position.Height": 52,
+    "Texts.Text": "KM2 welded",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Toggle color": "GVL_Sim.stInj.xKM2_Welded",
+    "Color variables.Normal state.Fill color": "16#FFF4F4F4",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFF0AA28",
+    "Input configuration.Toggle.Variable": "GVL_Sim.stInj.xKM2_Welded"
+   },
+   "page": null
+  },
+  {
+   "type": "RoundedRectangle",
+   "set": {
+    "Position.X": 436,
+    "Position.Y": 112,
+    "Position.Width": 192,
+    "Position.Height": 52,
+    "Texts.Text": "KM3 welded",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Toggle color": "GVL_Sim.stInj.xKM3_Welded",
+    "Color variables.Normal state.Fill color": "16#FFF4F4F4",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFF0AA28",
+    "Input configuration.Toggle.Variable": "GVL_Sim.stInj.xKM3_Welded"
+   },
+   "page": null
+  },
+  {
+   "type": "RoundedRectangle",
+   "set": {
+    "Position.X": 32,
+    "Position.Y": 175,
+    "Position.Width": 192,
+    "Position.Height": 52,
+    "Texts.Text": "KM1 failed",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Toggle color": "GVL_Sim.stInj.xKM1_Failed",
+    "Color variables.Normal state.Fill color": "16#FFF4F4F4",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFF0AA28",
+    "Input configuration.Toggle.Variable": "GVL_Sim.stInj.xKM1_Failed"
+   },
+   "page": null
+  },
+  {
+   "type": "RoundedRectangle",
+   "set": {
+    "Position.X": 234,
+    "Position.Y": 175,
+    "Position.Width": 192,
+    "Position.Height": 52,
+    "Texts.Text": "KM2 failed",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Toggle color": "GVL_Sim.stInj.xKM2_Failed",
+    "Color variables.Normal state.Fill color": "16#FFF4F4F4",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFF0AA28",
+    "Input configuration.Toggle.Variable": "GVL_Sim.stInj.xKM2_Failed"
+   },
+   "page": null
+  },
+  {
+   "type": "RoundedRectangle",
+   "set": {
+    "Position.X": 436,
+    "Position.Y": 175,
+    "Position.Width": 192,
+    "Position.Height": 52,
+    "Texts.Text": "KM3 failed",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Toggle color": "GVL_Sim.stInj.xKM3_Failed",
+    "Color variables.Normal state.Fill color": "16#FFF4F4F4",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFF0AA28",
+    "Input configuration.Toggle.Variable": "GVL_Sim.stInj.xKM3_Failed"
+   },
+   "page": null
+  },
+  {
+   "type": "RoundedRectangle",
+   "set": {
+    "Position.X": 32,
+    "Position.Y": 238,
+    "Position.Width": 192,
+    "Position.Height": 52,
+    "Texts.Text": "Stalled rotor",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Toggle color": "GVL_Sim.stInj.xStalled",
+    "Color variables.Normal state.Fill color": "16#FFF4F4F4",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFF0AA28",
+    "Input configuration.Toggle.Variable": "GVL_Sim.stInj.xStalled"
+   },
+   "page": null
+  },
+  {
+   "type": "RoundedRectangle",
+   "set": {
+    "Position.X": 234,
+    "Position.Y": 238,
+    "Position.Width": 192,
+    "Position.Height": 52,
+    "Texts.Text": "160% load",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Toggle color": "GVL_Sim.stInj.xOverload160",
+    "Color variables.Normal state.Fill color": "16#FFF4F4F4",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFF0AA28",
+    "Input configuration.Toggle.Variable": "GVL_Sim.stInj.xOverload160"
+   },
+   "page": null
+  },
+  {
+   "type": "RoundedRectangle",
+   "set": {
+    "Position.X": 436,
+    "Position.Y": 238,
+    "Position.Width": 192,
+    "Position.Height": 52,
+    "Texts.Text": "Phase loss",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Toggle color": "GVL_Sim.stInj.xPhaseLoss",
+    "Color variables.Normal state.Fill color": "16#FFF4F4F4",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFF0AA28",
+    "Input configuration.Toggle.Variable": "GVL_Sim.stInj.xPhaseLoss"
+   },
+   "page": null
+  },
+  {
+   "type": "RoundedRectangle",
+   "set": {
+    "Position.X": 32,
+    "Position.Y": 301,
+    "Position.Width": 192,
+    "Position.Height": 52,
+    "Texts.Text": "Undervoltage",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Toggle color": "GVL_Sim.stInj.xUndervoltage",
+    "Color variables.Normal state.Fill color": "16#FFF4F4F4",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFF0AA28",
+    "Input configuration.Toggle.Variable": "GVL_Sim.stInj.xUndervoltage"
+   },
+   "page": null
+  },
+  {
+   "type": "RoundedRectangle",
+   "set": {
+    "Position.X": 234,
+    "Position.Y": 301,
+    "Position.Width": 192,
+    "Position.Height": 52,
+    "Texts.Text": "Low suction",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Toggle color": "GVL_Sim.stInj.xLowSuction",
+    "Color variables.Normal state.Fill color": "16#FFF4F4F4",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFF0AA28",
+    "Input configuration.Toggle.Variable": "GVL_Sim.stInj.xLowSuction"
+   },
+   "page": null
+  },
+  {
+   "type": "RoundedRectangle",
+   "set": {
+    "Position.X": 436,
+    "Position.Y": 301,
+    "Position.Width": 192,
+    "Position.Height": 52,
+    "Texts.Text": "Hot bearing",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Toggle color": "GVL_Sim.stInj.xHotBearing",
+    "Color variables.Normal state.Fill color": "16#FFF4F4F4",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFF0AA28",
+    "Input configuration.Toggle.Variable": "GVL_Sim.stInj.xHotBearing"
+   },
+   "page": null
+  },
+  {
+   "type": "RoundedRectangle",
+   "set": {
+    "Position.X": 32,
+    "Position.Y": 364,
+    "Position.Width": 192,
+    "Position.Height": 52,
+    "Texts.Text": "Valve stuck",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Toggle color": "GVL_Sim.stInj.xValveStuck",
+    "Color variables.Normal state.Fill color": "16#FFF4F4F4",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFF0AA28",
+    "Input configuration.Toggle.Variable": "GVL_Sim.stInj.xValveStuck"
+   },
+   "page": null
+  },
+  {
+   "type": "RoundedRectangle",
+   "set": {
+    "Position.X": 234,
+    "Position.Y": 364,
+    "Position.Width": 192,
+    "Position.Height": 52,
+    "Texts.Text": "Power dip",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFF4F4F4",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Input configuration.Tap.Variable": "GVL_Sim.stInj.xPowerDip"
+   },
+   "page": null
+  },
+  {
+   "type": "RoundedRectangle",
+   "set": {
+    "Position.X": 436,
+    "Position.Y": 364,
+    "Position.Width": 192,
+    "Position.Height": 52,
+    "Texts.Text": "Reclose Q1",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFF4F4F4",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Input configuration.Tap.Variable": "GVL_Sim.xBreakerReclose"
+   },
+   "page": null
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 660,
+    "Position.Y": 102,
+    "Position.Width": 600,
+    "Position.Height": 142,
+    "Texts.Text": "",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "RoundedRectangle",
+   "set": {
+    "Position.X": 672,
+    "Position.Y": 112,
+    "Position.Width": 186,
+    "Position.Height": 52,
+    "Texts.Text": "Disable F05",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Toggle color": "GVL_Sim.xDisableF05",
+    "Color variables.Normal state.Fill color": "16#FFF4F4F4",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFF0AA28",
+    "Input configuration.Toggle.Variable": "GVL_Sim.xDisableF05"
+   },
+   "page": null
+  },
+  {
+   "type": "RoundedRectangle",
+   "set": {
+    "Position.X": 868,
+    "Position.Y": 112,
+    "Position.Width": 186,
+    "Position.Height": 52,
+    "Texts.Text": "Disable F06",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Toggle color": "GVL_Sim.xDisableF06",
+    "Color variables.Normal state.Fill color": "16#FFF4F4F4",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFF0AA28",
+    "Input configuration.Toggle.Variable": "GVL_Sim.xDisableF06"
+   },
+   "page": null
+  },
+  {
+   "type": "RoundedRectangle",
+   "set": {
+    "Position.X": 1064,
+    "Position.Y": 112,
+    "Position.Width": 186,
+    "Position.Height": 52,
+    "Texts.Text": "Run overload test",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Toggle color": "GVL_Sim.xRunOverloadTest",
+    "Color variables.Normal state.Fill color": "16#FFF4F4F4",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFF0AA28",
+    "Input configuration.Toggle.Variable": "GVL_Sim.xRunOverloadTest"
+   },
+   "page": null
+  },
+  {
+   "type": "RoundedRectangle",
+   "set": {
+    "Position.X": 672,
+    "Position.Y": 175,
+    "Position.Width": 186,
+    "Position.Height": 52,
+    "Texts.Text": "Test request KM2",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Toggle color": "GVL_Sim.xTestReqKM2",
+    "Color variables.Normal state.Fill color": "16#FFF4F4F4",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFF0AA28",
+    "Input configuration.Toggle.Variable": "GVL_Sim.xTestReqKM2"
+   },
+   "page": null
+  },
+  {
+   "type": "RoundedRectangle",
+   "set": {
+    "Position.X": 868,
+    "Position.Y": 175,
+    "Position.Width": 186,
+    "Position.Height": 52,
+    "Texts.Text": "Test request KM3",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Toggle color": "GVL_Sim.xTestReqKM3",
+    "Color variables.Normal state.Fill color": "16#FFF4F4F4",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFF0AA28",
+    "Input configuration.Toggle.Variable": "GVL_Sim.xTestReqKM3"
+   },
+   "page": null
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 660,
+    "Position.Y": 254,
+    "Position.Width": 600,
+    "Position.Height": 178,
+    "Texts.Text": "",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 670,
+    "Position.Y": 260,
+    "Position.Width": 165,
+    "Position.Height": 25,
+    "Texts.Text": "Time since start",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 835,
+    "Position.Y": 260,
+    "Position.Width": 115,
+    "Position.Height": 25,
+    "Texts.Text": "%.1f s",
+    "Text variables.Text variable": "PRG_Main.fbRecorder.rTime_s",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 670,
+    "Position.Y": 288,
+    "Position.Width": 165,
+    "Position.Height": 25,
+    "Texts.Text": "Star current",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 835,
+    "Position.Y": 288,
+    "Position.Width": 115,
+    "Position.Height": 25,
+    "Texts.Text": "%.0f A",
+    "Text variables.Text variable": "PRG_Main.fbRecorder.rPeakStar_A",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 670,
+    "Position.Y": 316,
+    "Position.Width": 165,
+    "Position.Height": 25,
+    "Texts.Text": "Time to 95% speed",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 835,
+    "Position.Y": 316,
+    "Position.Width": 115,
+    "Position.Height": 25,
+    "Texts.Text": "%.2f s",
+    "Text variables.Text variable": "PRG_Main.fbRecorder.rTime95_s",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 670,
+    "Position.Y": 344,
+    "Position.Width": 165,
+    "Position.Height": 25,
+    "Texts.Text": "Changeover speed",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 835,
+    "Position.Y": 344,
+    "Position.Width": 115,
+    "Position.Height": 25,
+    "Texts.Text": "%.1f %%",
+    "Text variables.Text variable": "PRG_Main.fbRecorder.rChangeover_pct",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 670,
+    "Position.Y": 372,
+    "Position.Width": 165,
+    "Position.Height": 25,
+    "Texts.Text": "Peak after changeover",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 835,
+    "Position.Y": 372,
+    "Position.Width": 115,
+    "Position.Height": 25,
+    "Texts.Text": "%.0f A",
+    "Text variables.Text variable": "PRG_Main.fbRecorder.rPeakDelta_A",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 670,
+    "Position.Y": 400,
+    "Position.Width": 165,
+    "Position.Height": 25,
+    "Texts.Text": "Start to trip",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 835,
+    "Position.Y": 400,
+    "Position.Width": 115,
+    "Position.Height": 25,
+    "Texts.Text": "%.2f s",
+    "Text variables.Text variable": "PRG_Main.fbRecorder.rTrip_s",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 966,
+    "Position.Y": 260,
+    "Position.Width": 165,
+    "Position.Height": 25,
+    "Texts.Text": "Switch to trip",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 1131,
+    "Position.Y": 260,
+    "Position.Width": 115,
+    "Position.Height": 25,
+    "Texts.Text": "%.2f s",
+    "Text variables.Text variable": "PRG_Main.fbRecorder.rReaction_s",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 966,
+    "Position.Y": 288,
+    "Position.Width": 165,
+    "Position.Height": 25,
+    "Texts.Text": "KM2+KM3 overlap",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 1131,
+    "Position.Y": 288,
+    "Position.Width": 115,
+    "Position.Height": 25,
+    "Texts.Text": "%u",
+    "Text variables.Text variable": "PRG_Main.fbRecorder.udiOverlap",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Color variables.Toggle color": "PRG_Main.fbRecorder.udiOverlap > 0",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFF07369"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 966,
+    "Position.Y": 316,
+    "Position.Width": 165,
+    "Position.Height": 25,
+    "Texts.Text": "Slow scans",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 1131,
+    "Position.Y": 316,
+    "Position.Width": 115,
+    "Position.Height": 25,
+    "Texts.Text": "%u",
+    "Text variables.Text variable": "GVL_Status.udiSlowScans",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Color variables.Toggle color": "GVL_Status.udiSlowScans > 0",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFF0AA28"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 966,
+    "Position.Y": 344,
+    "Position.Width": 165,
+    "Position.Height": 25,
+    "Texts.Text": "Breaker Q1",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 1131,
+    "Position.Y": 344,
+    "Position.Width": 115,
+    "Position.Height": 25,
+    "Texts.Text": "%s",
+    "Text variables.Text variable": "GVL_HMI.sQ1",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Color variables.Toggle color": "NOT GVL_Sim.xBreakerClosed",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFF07369"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 966,
+    "Position.Y": 372,
+    "Position.Width": 165,
+    "Position.Height": 25,
+    "Texts.Text": "Short circuit",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 1131,
+    "Position.Y": 372,
+    "Position.Width": 115,
+    "Position.Height": 25,
+    "Texts.Text": "%s",
+    "Text variables.Text variable": "GVL_Sim.xShortCircuit",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Color variables.Toggle color": "GVL_Sim.xShortCircuit",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFF07369"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 20,
+    "Position.Y": 442,
+    "Position.Width": 1240,
+    "Position.Height": 84,
+    "Texts.Text": "",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 28,
+    "Position.Y": 448,
+    "Position.Width": 96,
+    "Position.Height": 22,
+    "Texts.Text": "F01",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 28,
+    "Position.Y": 474,
+    "Position.Width": 96,
+    "Position.Height": 40,
+    "Texts.Text": "%u",
+    "Text variables.Text variable": "GVL_Retain.stKPI.audiTrips[1]",
+    "Font variables.Size": "18",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 130,
+    "Position.Y": 448,
+    "Position.Width": 96,
+    "Position.Height": 22,
+    "Texts.Text": "F02",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 130,
+    "Position.Y": 474,
+    "Position.Width": 96,
+    "Position.Height": 40,
+    "Texts.Text": "%u",
+    "Text variables.Text variable": "GVL_Retain.stKPI.audiTrips[2]",
+    "Font variables.Size": "18",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 232,
+    "Position.Y": 448,
+    "Position.Width": 96,
+    "Position.Height": 22,
+    "Texts.Text": "F03",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 232,
+    "Position.Y": 474,
+    "Position.Width": 96,
+    "Position.Height": 40,
+    "Texts.Text": "%u",
+    "Text variables.Text variable": "GVL_Retain.stKPI.audiTrips[3]",
+    "Font variables.Size": "18",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 334,
+    "Position.Y": 448,
+    "Position.Width": 96,
+    "Position.Height": 22,
+    "Texts.Text": "F04",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 334,
+    "Position.Y": 474,
+    "Position.Width": 96,
+    "Position.Height": 40,
+    "Texts.Text": "%u",
+    "Text variables.Text variable": "GVL_Retain.stKPI.audiTrips[4]",
+    "Font variables.Size": "18",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 436,
+    "Position.Y": 448,
+    "Position.Width": 96,
+    "Position.Height": 22,
+    "Texts.Text": "F05",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 436,
+    "Position.Y": 474,
+    "Position.Width": 96,
+    "Position.Height": 40,
+    "Texts.Text": "%u",
+    "Text variables.Text variable": "GVL_Retain.stKPI.audiTrips[5]",
+    "Font variables.Size": "18",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 538,
+    "Position.Y": 448,
+    "Position.Width": 96,
+    "Position.Height": 22,
+    "Texts.Text": "F06",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 538,
+    "Position.Y": 474,
+    "Position.Width": 96,
+    "Position.Height": 40,
+    "Texts.Text": "%u",
+    "Text variables.Text variable": "GVL_Retain.stKPI.audiTrips[6]",
+    "Font variables.Size": "18",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 640,
+    "Position.Y": 448,
+    "Position.Width": 96,
+    "Position.Height": 22,
+    "Texts.Text": "F07",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 640,
+    "Position.Y": 474,
+    "Position.Width": 96,
+    "Position.Height": 40,
+    "Texts.Text": "%u",
+    "Text variables.Text variable": "GVL_Retain.stKPI.audiTrips[7]",
+    "Font variables.Size": "18",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 742,
+    "Position.Y": 448,
+    "Position.Width": 96,
+    "Position.Height": 22,
+    "Texts.Text": "F08",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 742,
+    "Position.Y": 474,
+    "Position.Width": 96,
+    "Position.Height": 40,
+    "Texts.Text": "%u",
+    "Text variables.Text variable": "GVL_Retain.stKPI.audiTrips[8]",
+    "Font variables.Size": "18",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 844,
+    "Position.Y": 448,
+    "Position.Width": 96,
+    "Position.Height": 22,
+    "Texts.Text": "F09",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 844,
+    "Position.Y": 474,
+    "Position.Width": 96,
+    "Position.Height": 40,
+    "Texts.Text": "%u",
+    "Text variables.Text variable": "GVL_Retain.stKPI.audiTrips[9]",
+    "Font variables.Size": "18",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 946,
+    "Position.Y": 448,
+    "Position.Width": 96,
+    "Position.Height": 22,
+    "Texts.Text": "F10",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 946,
+    "Position.Y": 474,
+    "Position.Width": 96,
+    "Position.Height": 40,
+    "Texts.Text": "%u",
+    "Text variables.Text variable": "GVL_Retain.stKPI.audiTrips[10]",
+    "Font variables.Size": "18",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 1048,
+    "Position.Y": 448,
+    "Position.Width": 96,
+    "Position.Height": 22,
+    "Texts.Text": "F11",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 1048,
+    "Position.Y": 474,
+    "Position.Width": 96,
+    "Position.Height": 40,
+    "Texts.Text": "%u",
+    "Text variables.Text variable": "GVL_Retain.stKPI.audiTrips[11]",
+    "Font variables.Size": "18",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 1150,
+    "Position.Y": 448,
+    "Position.Width": 96,
+    "Position.Height": 22,
+    "Texts.Text": "F12",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 1150,
+    "Position.Y": 474,
+    "Position.Width": 96,
+    "Position.Height": 40,
+    "Texts.Text": "%u",
+    "Text variables.Text variable": "GVL_Retain.stKPI.audiTrips[12]",
+    "Font variables.Size": "18",
+    "Font variables.Color": "16#FF303030",
+    "Font variables.Flags": "2",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 20,
+    "Position.Y": 536,
+    "Position.Width": 1240,
+    "Position.Height": 254,
+    "Texts.Text": "",
+    "Text variables.Text variable": "",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 30,
+    "Position.Y": 542,
+    "Position.Width": 1220,
+    "Position.Height": 23,
+    "Texts.Text": "%s",
+    "Text variables.Text variable": "GVL_HMI.asEvents[1]",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 30,
+    "Position.Y": 566,
+    "Position.Width": 1220,
+    "Position.Height": 23,
+    "Texts.Text": "%s",
+    "Text variables.Text variable": "GVL_HMI.asEvents[2]",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 30,
+    "Position.Y": 590,
+    "Position.Width": 1220,
+    "Position.Height": 23,
+    "Texts.Text": "%s",
+    "Text variables.Text variable": "GVL_HMI.asEvents[3]",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 30,
+    "Position.Y": 614,
+    "Position.Width": 1220,
+    "Position.Height": 23,
+    "Texts.Text": "%s",
+    "Text variables.Text variable": "GVL_HMI.asEvents[4]",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 30,
+    "Position.Y": 638,
+    "Position.Width": 1220,
+    "Position.Height": 23,
+    "Texts.Text": "%s",
+    "Text variables.Text variable": "GVL_HMI.asEvents[5]",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 30,
+    "Position.Y": 662,
+    "Position.Width": 1220,
+    "Position.Height": 23,
+    "Texts.Text": "%s",
+    "Text variables.Text variable": "GVL_HMI.asEvents[6]",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 30,
+    "Position.Y": 686,
+    "Position.Width": 1220,
+    "Position.Height": 23,
+    "Texts.Text": "%s",
+    "Text variables.Text variable": "GVL_HMI.asEvents[7]",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 30,
+    "Position.Y": 710,
+    "Position.Width": 1220,
+    "Position.Height": 23,
+    "Texts.Text": "%s",
+    "Text variables.Text variable": "GVL_HMI.asEvents[8]",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 30,
+    "Position.Y": 734,
+    "Position.Width": 1220,
+    "Position.Height": 23,
+    "Texts.Text": "%s",
+    "Text variables.Text variable": "GVL_HMI.asEvents[9]",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  },
+  {
+   "type": "Rectangle",
+   "set": {
+    "Position.X": 30,
+    "Position.Y": 758,
+    "Position.Width": 1220,
+    "Position.Height": 23,
+    "Texts.Text": "%s",
+    "Text variables.Text variable": "GVL_HMI.asEvents[10]",
+    "Font variables.Size": "14",
+    "Font variables.Color": "16#FF303030",
+    "Text properties.Horizontal alignment": "LEFT",
+    "Color variables.Normal state.Fill color": "16#FFE6E6E6",
+    "Color variables.Normal state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Frame color": "16#FF606060",
+    "Color variables.Alarm state.Fill color": "16#FFC0C0C0",
+    "Appearance variables.Line style": "5",
+    "Appearance variables.Fill attributes": "1"
+   }
+  }
+ ]
+}
